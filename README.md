@@ -1,16 +1,16 @@
 # 💫 Hi 👋, I'm Kiran
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+**A passionate Cloud Engineer || DevOps Engineer || Content Creator **
 
-Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **kirankulal2002@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Network Anomaly Detection  Using Machine Learning
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
+- 🌱 **I’m currently learning:** jenkins
+- 👯 **I’m looking to collaborate on:** nothing
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Imran Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- 📫 **How to reach me:** kirankulal2002@gmail.com
+- 😄 **Pronouns:** Kiru
+- ⚡ **Fun fact:** I Love Tech and Tech Loves Me
 
 ## 🔗 I am a Content Creator. 😊😊
 ## 🌐 Socials:
