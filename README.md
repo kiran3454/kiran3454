@@ -9,7 +9,7 @@ Email Me 👉 ✉️ **kirankulal2002@gmail.com** For Collaboration/Project or A
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** kirankulal2002@gmail.com
-- 😄 **Pronouns:** Kiru
+- 😄 **Pronouns:** Him
 - ⚡ **Fun fact:** I Love Tech and Tech Loves Me
 
 ## 🔗 I am a Content Creator. 😊😊
