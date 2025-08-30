@@ -4,9 +4,9 @@
 Email Me 👉 ✉️ **kirankulal2002@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Network Anomaly Detection  Using Machine Learning
-- 🌱 **I’m currently learning:** jenkins
+- 🌱 **I’m currently learning:** jenkins,gitlabs,Docker
 - 👯 **I’m looking to collaborate on:** nothing
-- 🤔 **I’m looking for help with:** Your project here
+- 🤔 **I’m looking for help with:** searching new things
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** kirankulal2002@gmail.com
 - 😄 **Pronouns:** Him
