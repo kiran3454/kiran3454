@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Kiran
-**A passionate Cloud Engineer || DevOps Engineer || Content Creator **
+**A passionate DevOps Engineer || Content Creator **
 
 Email Me 👉 ✉️ **kirankulal2002@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
